@@ -1,0 +1,41 @@
+documents,5000
+words,907654
+unique,19966
+
+[tst_build] nodes_per_block,median_ms
+1,90.3
+1024,73.4
+
+[fuzzy] method,k,us_per_query,visited_per_query,distances_per_query
+linear_scan,1,2946.4,19966,19966
+bk_plain,1,128.1,510,510
+bk_cutoff,1,136.6,510,510
+bk_myers,1,54.7,510,510
+bk_qgram,1,224.4,510,412
+damerau_plain,1,143.8,510,510
+damerau_qgram,1,275.8,510,461
+linear_scan,2,2994.4,19966,19966
+bk_plain,2,736.7,2959,2959
+bk_cutoff,2,849.3,2959,2959
+bk_myers,2,350.0,2959,2959
+bk_qgram,2,1386.1,2959,2806
+damerau_plain,2,892.6,2959,2959
+damerau_qgram,2,1463.9,2959,2959
+
+[distance] length,dp_ns,cutoff_ns,myers_ns
+6,144,204,59
+12,277,124,67
+24,757,123,162
+48,2899,126,264
+64,5563,165,344
+
+[autocomplete] method,us_per_query,nodes_per_query
+pruned_top10,5.0,45
+collect_and_sort,202.8,
+
+[compression] raw_bytes,compressed_bytes
+2544812,924807
+[compressed_intersect] other_list,raw_adaptive_us,compressed_us
+4968_with_4999,7.97,50.96
+777_with_4999,6.96,14.31
+44_with_4999,0.66,4.97

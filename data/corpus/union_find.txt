@@ -1,0 +1,4 @@
+Disjoint Set Union
+Disjoint set union, also called union find, tracks elements partitioned into disjoint sets. It supports find, which returns the representative of a set, and union, which merges two sets.
+With path compression and union by rank, each operation runs in nearly constant amortized time, bounded by the inverse Ackermann function.
+Union find is used in Kruskal's algorithm, connected components and cycle detection in undirected graphs.

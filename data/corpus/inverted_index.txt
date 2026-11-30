@@ -1,0 +1,5 @@
+Inverted Index and Search Engines
+An inverted index maps each term to the list of documents that contain it, like the index at the back of a textbook.
+A positional index also stores the position of each term in a document, which enables exact phrase queries.
+Search engines rank documents with scoring functions such as TF IDF and BM25. BM25 rewards rare terms and saturates term frequency so that repeating a word does not dominate the score.
+The top k results are selected efficiently with a min heap.

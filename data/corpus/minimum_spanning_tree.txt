@@ -1,0 +1,4 @@
+Minimum Spanning Trees
+A minimum spanning tree connects all vertices of a weighted undirected graph with the minimum total edge weight and no cycles.
+Kruskal's algorithm sorts edges by weight and adds them one by one, using a disjoint set union data structure to skip edges that would form a cycle.
+Prim's algorithm grows the tree from a starting vertex, always adding the cheapest edge using a priority queue.

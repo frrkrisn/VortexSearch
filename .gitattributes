@@ -1,0 +1,2 @@
+# Size filters and the recorded test session depend on exact file bytes.
+data/corpus/*.txt -text

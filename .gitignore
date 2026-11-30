@@ -1,0 +1,11 @@
+build/
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.idx
+.vscode/
+.vs/
+data/generated/
+index_data/

@@ -1,0 +1,5 @@
+Time and Space Complexity
+Big O notation describes the upper bound of an algorithm's growth rate as input size increases.
+Common complexities in increasing order: O(1) constant, O(log n) logarithmic, O(n) linear, O(n log n), O(n^2) quadratic and O(2^n) exponential.
+Amortized analysis averages the cost of operations over a sequence, such as dynamic array resizing.
+Space complexity measures extra memory used by an algorithm, including recursion stack depth.

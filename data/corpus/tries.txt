@@ -1,0 +1,4 @@
+Tries and Ternary Search Trees
+A trie is a tree used to store strings where each edge represents a character. Searching for a word of length L takes O(L) time, independent of how many words are stored.
+Tries support prefix search and autocomplete efficiently. However a standard trie node may hold 26 pointers, which wastes memory.
+A ternary search tree stores one character per node with three children: less than, equal and greater than. It combines the memory efficiency of a binary search tree with the speed of a trie.

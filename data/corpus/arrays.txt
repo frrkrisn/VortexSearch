@@ -1,0 +1,4 @@
+Arrays
+An array stores elements in contiguous memory locations. Each element is accessed by its index in constant time, O(1). Inserting or deleting in the middle of an array takes linear time because elements must be shifted.
+Dynamic arrays such as std::vector in C++ or ArrayList in Java grow automatically. When capacity is full, a new block of double size is allocated and elements are copied. The amortized cost of push_back is O(1).
+Common array techniques include two pointers, sliding window and prefix sums. Prefix sums answer range sum queries in constant time after linear preprocessing.

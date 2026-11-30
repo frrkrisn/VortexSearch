@@ -1,0 +1,4 @@
+Stacks and Queues
+A stack follows Last In First Out (LIFO) order. Push adds to the top and pop removes from the top. Stacks are used for function call management, undo operations, expression evaluation and balanced parentheses checking.
+A queue follows First In First Out (FIFO) order. Enqueue adds at the rear and dequeue removes from the front. Queues are used in breadth first search, task scheduling and buffering.
+A deque allows insertion and deletion at both ends. A monotonic stack solves next greater element problems in linear time.

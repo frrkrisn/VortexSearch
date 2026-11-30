@@ -1,0 +1,5 @@
+Graphs
+A graph consists of vertices connected by edges. Graphs can be directed or undirected, weighted or unweighted.
+Graphs are represented using an adjacency matrix, which takes O(V^2) space, or an adjacency list, which takes O(V + E) space.
+Breadth first search explores a graph level by level using a queue and finds shortest paths in unweighted graphs. Depth first search goes deep using a stack or recursion and is used for cycle detection and topological sort.
+Graphs model road networks, social networks, the web and dependency systems.

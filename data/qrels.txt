@@ -1,0 +1,24 @@
+# Relevance judgments for data/corpus.   query | file:grade ...
+# Grade 2: the document is mainly about the query. Grade 1: it helps partly.
+# These were drafted by an AI assistant. Review and correct them before using
+# the scores in a report.
+shortest path | shortest_paths.txt:2 graphs.txt:1
+minimum spanning tree | minimum_spanning_tree.txt:2 union_find.txt:1
+binary search | binary_search.txt:2 binary_search_trees.txt:1
+binary search tree | binary_search_trees.txt:2 balanced_trees.txt:1 tries.txt:1
+balanced tree rotations | balanced_trees.txt:2 binary_search_trees.txt:1
+priority queue | heaps.txt:2 shortest_paths.txt:1 minimum_spanning_tree.txt:1
+queue stack | stacks_queues.txt:2 graphs.txt:1
+hash collisions | hash_tables.txt:2
+prefix autocomplete | tries.txt:2
+spell checking typo | bk_trees.txt:2
+edit distance | bk_trees.txt:2 dynamic_programming.txt:2
+phrase queries positions | inverted_index.txt:2
+ranking documents | inverted_index.txt:2
+sorting stable | sorting.txt:2
+amortized cost | arrays.txt:2 complexity.txt:2
+cycle detection | graphs.txt:1 union_find.txt:2 linked_lists.txt:1 minimum_spanning_tree.txt:1
+overlapping subproblems | dynamic_programming.txt:2
+contiguous memory | arrays.txt:2 linked_lists.txt:1
+disjoint sets | union_find.txt:2 minimum_spanning_tree.txt:1
+heap sort | sorting.txt:2 heaps.txt:1

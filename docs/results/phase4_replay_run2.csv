@@ -1,0 +1,31 @@
+category,query,mode,strategy,matched,comparisons,total_p50_us,total_p95_us,total_max_us,match_p50_us,match_p95_us,match_max_us
+"and-skewed","babe kada",and,adaptive,249,2415,15.1,26.4,34.4,2.3,3.5,4.4
+"and-skewed","bobe keda",and,adaptive,263,2450,15.5,23.1,35.9,2.3,4.0,7.3
+"and-skewed","babe vafo",and,adaptive,84,1038,7.1,7.4,8.9,1.2,1.3,1.8
+"and-skewed","bobe vefo",and,adaptive,95,1164,7.7,13.9,14.1,1.3,2.4,2.5
+"and-skewed","babe sane",and,adaptive,32,467,4.5,6.2,6.2,0.7,0.8,0.9
+"and-skewed","bobe sene",and,adaptive,38,560,4.9,5.3,6.0,0.8,1.0,1.1
+"and-skewed","babe sagebe",and,adaptive,10,192,3.4,3.6,4.0,0.5,0.5,0.6
+"and-skewed","bobe segebe",and,adaptive,15,262,3.8,4.0,8.9,0.5,0.7,5.5
+"and-three","babe fabe kaga",and,adaptive,62,1845,8.8,9.6,12.1,2.0,2.4,3.2
+"and-three","bebe febe kala",and,adaptive,47,1335,7.7,13.9,14.5,1.7,3.0,3.2
+"and-three","bibe fibe kana",and,adaptive,31,1045,6.6,7.7,7.8,1.4,1.7,1.9
+"and-three","bobe fobe kara",and,adaptive,23,832,5.6,7.2,7.6,1.2,1.5,1.6
+"and-similar","babe bebe",and,adaptive,4967,5000,37.1,58.4,60.8,7.4,13.4,14.5
+"and-similar","bibe bobe",and,adaptive,4643,4966,34.1,66.1,74.1,8.2,16.8,23.3
+"and-similar","bube dabe",and,adaptive,4167,4894,45.6,50.5,52.3,10.8,12.6,13.6
+"and-similar","debe dibe",and,adaptive,3678,4771,28.2,38.6,42.0,6.7,8.5,11.6
+"or","kabe kebe kibe",or,adaptive,4247,0,30.8,42.8,46.9,8.3,9.1,10.7
+"or","vabo vebo vibo",or,adaptive,1045,0,12.5,13.3,15.8,4.8,5.5,7.6
+"or","palu pelu pilu",or,adaptive,153,0,12.3,16.3,19.5,4.1,4.5,5.4
+"boolean","(dabe OR debe) AND babe AND NOT bibe",or,adaptive,134,5000,48.6,119.6,126.4,27.0,64.5,73.4
+"boolean","(sabe OR sebe) AND babe AND NOT bibe",or,adaptive,48,4999,38.4,52.5,84.3,28.0,41.5,70.7
+"boolean","(fado OR fedo) AND babe AND NOT bibe",or,adaptive,6,3006,20.0,23.0,27.2,14.9,17.8,21.7
+"phrase","""babe bebe""",or,adaptive,2540,5000,1234.7,1754.9,1785.5,1194.6,1670.9,1734.7
+"phrase","""bobe bube""",or,adaptive,354,4940,399.3,523.4,532.7,357.3,473.5,474.4
+"phrase","""dobe dube""",or,adaptive,79,4635,194.9,223.8,239.8,184.9,210.0,229.8
+"wildcard","fab*",or,adaptive,4077,0,32.5,54.0,57.2,7.2,12.5,18.1
+"wildcard","bebe *de",and,adaptive,4506,4990,108.6,145.4,169.3,24.1,36.0,41.7
+"filter","dibe size>1kb",or,adaptive,2424,4305,42.2,106.6,122.0,29.4,82.1,95.3
+"filter","babe mabi size:500b..1kb",and,adaptive,198,4250,45.3,127.8,154.8,26.7,83.0,100.6
+"typo","pugox",or,adaptive,66,0,52.1,70.9,77.3,0.1,0.2,0.2

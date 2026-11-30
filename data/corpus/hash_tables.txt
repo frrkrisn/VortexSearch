@@ -1,0 +1,5 @@
+Hash Tables
+A hash table maps keys to values using a hash function that converts a key into an array index. Average time for insert, search and delete is O(1).
+Collisions happen when two keys hash to the same index. Separate chaining stores colliding keys in a linked list. Open addressing uses linear probing, quadratic probing or double hashing to find another slot.
+The load factor is the number of entries divided by the number of buckets. When the load factor grows too high the table is resized and rehashed.
+In C++ std::unordered_map is a hash table, while std::map is a balanced binary search tree.

@@ -1,0 +1,13 @@
+VortexSearch - indexed 'data/corpus' in 10 ms
+Documents: 18
+Unique terms: 540
+TST nodes: 1964
+Avg doc length: 91.2778 words
+20 judged queries
+setup                  NDCG@10      MRR
+bm25                    0.9750   1.0000
+bm25+                   0.9750   1.0000
+tfidf                   0.9778   1.0000
+bm25 title=3            0.9750   1.0000
+bm25 proximity=1        0.9733   1.0000
+bm25 title=3 prox=1     0.9733   1.0000

@@ -1,0 +1,5 @@
+Sorting Algorithms
+Bubble sort, selection sort and insertion sort run in O(n^2) time and are simple to implement. Insertion sort is fast for nearly sorted data.
+Merge sort uses divide and conquer and always runs in O(n log n) time but needs extra memory. Quick sort picks a pivot and partitions the array, running in O(n log n) on average but O(n^2) in the worst case.
+Heap sort uses a binary heap and runs in O(n log n) time in place. Counting sort and radix sort achieve linear time for integers in a small range.
+A sorting algorithm is stable if equal elements keep their original order.

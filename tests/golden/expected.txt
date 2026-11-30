@@ -1,0 +1,281 @@
+VortexSearch - indexed 'data/corpus' in T ms
+Documents: 18
+Unique terms: 540
+TST nodes: 1964
+Avg doc length: 91.2778 words
+
+Commands:
+  <query>          ranked search; spaces mean OR
+  search <query>   same, for queries that start with a command word
+  and <query>      spaces mean AND
+    operators      AND  OR  NOT  ( )  -word  "a phrase"
+    wildcards      word*  *word
+    filters        size>1kb  size:500b..2kb  year:2023..2025
+  explain <query>  show the parse, plan steps and score parts
+  prefix <p>       autocomplete, most widespread words first
+  show <n>         print result #n of the last search
+  html <file>      save the last results as a new .html file
+  fuzzy <w> [k]    top 10 words within k edits (default 2)
+  set <name> <v>   scorer, title, proximity or distance; settings shows them
+  cache lru|lfu <size>, cache off, cache stats
+  history          past commands; !n or !! runs one again
+  sync             update a saved index after files change
+  stats | help | quit
+
+>   5 matching docs, top 5 (T us)
+  1. shortest_paths.txt           score=3.7917
+     [shortest] [path] algorithms dijkstra s algorithm finds [shortest] paths from a source in a...
+  2. balanced_trees.txt           score=3.3031
+     ...that the longest [path] is at most twice the [shortest] [path] red black trees...
+  3. heaps.txt                    score=2.6359
+     ...it is used in dijkstra s [shortest] [path] algorithm huffman coding and finding the...
+  4. union_find.txt               score=1.6001
+     ...union which merges two sets with [path] compression and union by rank each operation...
+  5. graphs.txt                   score=1.4487
+     ...level using a queue and finds [shortest] paths in unweighted graphs depth first search...
+
+>   3 matching docs, top 3 (T us)
+  1. balanced_trees.txt           score=3.3031
+     ...that the longest [path] is at most twice the [shortest] [path] red black trees...
+  2. union_find.txt               score=1.6001
+     ...union which merges two sets with [path] compression and union by rank each operation...
+  3. graphs.txt                   score=1.4487
+     ...level using a queue and finds [shortest] paths in unweighted graphs depth first search...
+
+>   1 matching docs, top 1 (T us)
+  1. sorting.txt                  score=6.0262
+     ...in the worst case [heap] [sort] uses a binary [heap] and runs in o...
+
+>   3 matching docs, top 3 (T us)
+  1. binary_search_trees.txt      score=4.2659
+     [binary] [search] trees a [binary] [search] [tree] is a [binary] [tree] where every node...
+  2. tries.txt                    score=3.3965
+     ...the memory efficiency of a [binary] [search] [tree] with the speed of a trie
+  3. hash_tables.txt              score=2.4955
+     ...map is a hash table while std map is a balanced [binary] [search] [tree]
+
+>   0 matching docs, top 0 (T us)
+
+>   'huffmn' not found, using 'huffman' (BK-Tree)
+  'codng' not found, using 'coding' (BK-Tree)
+  1 matching docs, top 1 (T us)
+  1. heaps.txt                    score=4.6464
+     ...in dijkstra s shortest path algorithm [huffman] [coding] and finding the top k elements...
+
+>   ---- heaps.txt ----
+  Heaps and Priority Queues
+  A binary heap is a complete binary tree stored in an array. In a min heap every parent is smaller than its children, so the minimum element is always at the root.
+  Insert and extract min take O(log n) time using sift up and sift down. Building a heap from an array takes O(n) time with heapify.
+  A priority queue is usually implemented with a heap. It is used in Dijkstra's shortest path algorithm, Huffman coding, and finding the top k elements.
+  To keep the top k largest elements, maintain a min heap of size k and replace the root when a larger element arrives.
+
+>   checked 70 BK-Tree nodes
+  tree (distance 1, 7 docs)
+  trie (distance 1, 1 docs)
+
+>   checked 190 BK-Tree nodes
+  algorithm (distance 1, 7 docs)
+  algorithms (distance 2, 2 docs)
+
+>   binary (7 docs)
+
+>   dynamic (4 docs)
+
+>   (no completions)
+
+>   No searchable terms.
+
+>   'qqqqqqqq' not found (no close match)
+  0 matching docs, top 0 (T us)
+
+>   'qqqqqqqq' not found (no close match)
+  0 matching docs, top 0 (T us)
+
+>   No result #9 from last search.
+
+> 
+Commands:
+  <query>          ranked search; spaces mean OR
+  search <query>   same, for queries that start with a command word
+  and <query>      spaces mean AND
+    operators      AND  OR  NOT  ( )  -word  "a phrase"
+    wildcards      word*  *word
+    filters        size>1kb  size:500b..2kb  year:2023..2025
+  explain <query>  show the parse, plan steps and score parts
+  prefix <p>       autocomplete, most widespread words first
+  show <n>         print result #n of the last search
+  html <file>      save the last results as a new .html file
+  fuzzy <w> [k]    top 10 words within k edits (default 2)
+  set <name> <v>   scorer, title, proximity or distance; settings shows them
+  cache lru|lfu <size>, cache off, cache stats
+  history          past commands; !n or !! runs one again
+  sync             update a saved index after files change
+  stats | help | quit
+
+> Documents: 18
+Unique terms: 540
+TST nodes: 1964
+Avg doc length: 91.2778 words
+
+>   1 matching docs, top 1 (T us)
+  1. stacks_queues.txt            score=8.9562
+     ...and queues a stack follows [last] in [first] [out] lifo order push adds to...
+
+>   checked 4 BK-Tree nodes
+  tree (distance 0, 7 docs)
+
+>   Usage: fuzzy <word> [k]   (k is a whole number, 0 or more)
+
+>   'qqqqqqqq' not found (no close match)
+  0 matching docs, top 0 (T us)
+
+>   No result #1 from last search.
+
+>   'foo' not found, using 'too' (BK-Tree)
+  'bar' not found (no close match)
+  1 matching docs, top 1 (T us)
+  1. hash_tables.txt              score=2.3521
+     ...buckets when the load factor grows [too] high the table is resized and rehashed...
+
+>   4 matching docs, top 4 (T us)
+  1. binary_search.txt            score=2.6048
+     [binary] [search] [binary] [search] finds a target in a sorted array by repeatedly halving...
+  2. binary_search_trees.txt      score=2.6028
+     [binary] [search] trees a [binary] [search] tree is a [binary] tree where every node...
+  3. balanced_trees.txt           score=1.6825
+     balanced trees self balancing [binary] [search] trees keep the height at o log n...
+  4. hash_tables.txt              score=1.6344
+     ...map is a hash table while std map is a balanced [binary] [search] tree
+
+>   2 matching docs, top 2 (T us)
+  1. sorting.txt                  score=6.0262
+     ...in the worst case [heap] [sort] uses a binary [heap] and runs in o...
+  2. graphs.txt                   score=3.7412
+     ...a [stack] or recursion and is used for cycle detection and topological [sort] graphs...
+
+>   2 matching docs, top 2 (T us)
+  1. bk_trees.txt                 score=1.4480
+     ...a bk [tree] or burkhard keller [tree] is a metric [tree] that organizes words...
+  2. minimum_spanning_tree.txt    score=1.3633
+     minimum spanning trees a minimum spanning [tree] connects all vertices of a weighted undirected...
+
+>   2 matching docs, top 2 (T us)
+  1. shortest_paths.txt           score=2.8527
+     shortest path algorithms [dijkstra] s algorithm finds shortest paths from a source in a...
+  2. heaps.txt                    score=1.8558
+     ...a heap it is used in [dijkstra] s shortest path algorithm huffman coding and...
+
+>   3 matching docs, top 3 (T us)
+  1. heaps.txt                    score=10.8567
+     ...n time [using] sift up and sift down [building] a [heap] from an array...
+  2. sorting.txt                  score=10.0451
+     ...binary [heap] and runs in o n log n time in place [counting] sort...
+  3. inverted_index.txt           score=6.8706
+     ...queries search engines rank documents with [scoring] functions such as tf idf and bm25...
+
+>   2 matching docs, top 2 (T us)
+  1. heaps.txt                    score=2.9056
+     ...[heap] is a complete binary tree stored in an array in a min [heap]...
+  2. sorting.txt                  score=2.1739
+     ...in the worst case [heap] sort uses a binary [heap] and runs in o...
+
+>   AND needs something on both sides.
+
+>   Parsed: AND(heap, sort)
+  Strategy: adaptive, scorer: bm25
+    term sort: 2 docs
+    term heap: 3 docs
+    merge  2 x 3 -> 1 (4 comparisons)
+  Score sorting.txt: heap=2.1739 sort=3.8524
+  1 matching docs, top 1 (T us)
+  1. sorting.txt                  score=6.0262
+     ...in the worst case [heap] [sort] uses a binary [heap] and runs in o...
+
+>   Parsed: AND(OR(graph, OR(dijkstra, kruskal)), NOT(tree))
+  Strategy: adaptive, scorer: bm25
+    term graph: 3 docs
+    term dijkstra: 2 docs
+    term kruskal: 2 docs
+    union of 2 -> 4 docs
+    union of 2 -> 5 docs
+    term tree: 7 docs
+    exclude tree: 5 -> 3
+  Score shortest_paths.txt: graph=1.7487 dijkstra=2.8527
+  Score graphs.txt: graph=2.3352
+  Score union_find.txt: kruskal=2.2531
+  3 matching docs, top 3 (T us)
+  1. shortest_paths.txt           score=4.6014
+     ...algorithms [dijkstra] s algorithm finds shortest paths from a source in a [graph] with...
+  2. graphs.txt                   score=2.3352
+     graphs a [graph] consists of vertices connected by edges graphs can be directed or...
+  3. union_find.txt               score=2.2531
+     ...function union find is used in [kruskal] s algorithm connected components and cycle detection...
+
+>   checked 59 BK-Tree nodes
+  (no matches)
+
+>   scorer bm25, title 1, proximity 0, distance damerau
+
+>   checked 97 BK-Tree nodes
+  search (distance 1, 10 docs)
+
+>   search (10 docs)
+  stores (7 docs)
+  s (6 docs)
+  shortest (4 docs)
+  sorted (4 docs)
+  size (3 docs)
+  smaller (3 docs)
+  so (3 docs)
+  stack (3 docs)
+  std (3 docs)
+
+>   scorer bm25+, title 1, proximity 0, distance damerau
+
+>   5 matching docs, top 5 (T us)
+  1. shortest_paths.txt           score=7.2180
+     [shortest] [path] algorithms dijkstra s algorithm finds [shortest] paths from a source in a...
+  2. balanced_trees.txt           score=6.6895
+     ...that the longest [path] is at most twice the [shortest] [path] red black trees...
+  3. heaps.txt                    score=5.9678
+     ...it is used in dijkstra s [shortest] [path] algorithm huffman coding and finding the...
+  4. union_find.txt               score=3.2891
+     ...union which merges two sets with [path] compression and union by rank each operation...
+  5. graphs.txt                   score=3.1253
+     ...level using a queue and finds [shortest] paths in unweighted graphs depth first search...
+
+>   scorer tfidf, title 1, proximity 0, distance damerau
+
+>   scorer tfidf, title 3, proximity 0, distance damerau
+
+>   scorer tfidf, title 3, proximity 1, distance damerau
+
+>   Parsed: OR(binary, search, tree)
+  Strategy: adaptive, scorer: tfidf
+    term binary: 7 docs
+    term search: 10 docs
+    term tree: 7 docs
+    union of 3 -> 13 docs
+  Score binary_search_trees.txt: binary=2.6367 search=1.6410 tree=2.4645 proximity=1.0000
+  Score tries.txt: binary=0.9445 search=1.6410 tree=1.9821 proximity=1.0000
+  Score binary_search.txt: binary=2.4645 search=1.8793 proximity=1.0000
+  Score hash_tables.txt: binary=0.9445 search=0.9952 tree=0.9445 proximity=1.0000
+  Score balanced_trees.txt: binary=0.9445 search=0.9952 tree=1.5991 proximity=0.1176
+  13 matching docs, top 5 (T us)
+  1. binary_search_trees.txt      score=7.7422
+     [binary] [search] trees a [binary] [search] [tree] is a [binary] [tree] where every node...
+  2. tries.txt                    score=5.5675
+     ...the memory efficiency of a [binary] [search] [tree] with the speed of a trie
+  3. binary_search.txt            score=5.3438
+     [binary] [search] [binary] [search] finds a target in a sorted array by repeatedly halving...
+  4. hash_tables.txt              score=3.8841
+     ...map is a hash table while std map is a balanced [binary] [search] [tree]
+  5. balanced_trees.txt           score=3.6564
+     balanced trees self balancing [binary] [search] trees keep the height at o log n...
+
+>   Usage: set scorer bm25|bm25+|tfidf, set title 1..100, set proximity 0..100,
+         set distance levenshtein|damerau
+
+>   scorer tfidf, title 3, proximity 1, distance damerau
+
+> 

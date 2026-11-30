@@ -1,0 +1,5 @@
+Binary Search
+Binary search finds a target in a sorted array by repeatedly halving the search range. It runs in O(log n) time.
+Compare the target with the middle element. If it is smaller, search the left half, otherwise search the right half.
+Binary search on the answer is a technique where we search over the range of possible answers and check feasibility with a helper function.
+Lower bound and upper bound find the first position not less than and greater than a value.

@@ -1,0 +1,4 @@
+BK Trees and Spell Checking
+A BK tree, or Burkhard Keller tree, is a metric tree that organizes words by edit distance. Each child edge is labeled with the distance between the child and its parent.
+To find words within distance k of a query, compute the distance d to the current node and only visit children with edge labels between d minus k and d plus k. The triangle inequality guarantees that no other branch can contain a match.
+BK trees are used for spell checking, fuzzy search and typo tolerance in search engines.

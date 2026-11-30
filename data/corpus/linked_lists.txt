@@ -1,0 +1,5 @@
+Linked Lists
+A linked list is a linear data structure where each node holds a value and a pointer to the next node. Unlike arrays, linked lists do not need contiguous memory.
+Insertion and deletion at the head take O(1) time, but accessing the k-th element requires traversal in O(n) time.
+A doubly linked list stores pointers to both the previous and next node. A circular linked list connects the tail back to the head.
+Classic problems: reverse a linked list, detect a cycle using Floyd's tortoise and hare algorithm, and merge two sorted lists.

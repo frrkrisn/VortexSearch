@@ -1,0 +1,4 @@
+Binary Search Trees
+A binary search tree is a binary tree where every node in the left subtree has a smaller key and every node in the right subtree has a larger key.
+Search, insert and delete take O(h) time where h is the height of the tree. In the worst case a skewed tree has height n, giving linear time.
+An inorder traversal of a binary search tree visits keys in sorted order. Preorder and postorder traversals are used for copying and deleting trees.

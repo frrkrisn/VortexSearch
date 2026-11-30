@@ -1,0 +1,5 @@
+Balanced Trees
+Self balancing binary search trees keep the height at O(log n) so every operation stays logarithmic.
+An AVL tree stores a balance factor in each node and performs left and right rotations after insertion or deletion when the balance factor exceeds one.
+A red black tree colors each node red or black and guarantees that the longest path is at most twice the shortest path. Red black trees are used inside std::map and Java TreeMap.
+B trees are balanced search trees with many children per node, designed for databases and file systems that read large disk blocks.

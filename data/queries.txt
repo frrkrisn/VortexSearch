@@ -1,0 +1,21 @@
+# ranked
+shortest path
+binary search tree
+heap priority queue
+# and
+and heap sort
+and graph shortest path
+# boolean
+(heap OR stack) AND sort
+graph (dijkstra OR kruskal) -tree
+tree AND NOT binary
+# phrase
+"binary search tree"
+"last in first out"
+# wildcard
+dijk*
+*ing AND heap
+# filter
+heap size>500b
+# typo
+huffmn codng

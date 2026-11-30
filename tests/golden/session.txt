@@ -1,0 +1,46 @@
+shortest path
+shortest path -dijkstra
+and heap sort
+"binary search tree"
+"tree search"
+huffmn codng
+show 1
+fuzzy tre 1
+fuzzy algoritm 2
+prefix bin
+prefix dyn
+prefix zzz
+the of
+qqqqqqqq
+and heap qqqqqqqq
+show 9
+help
+stats
+"last in first out"
+fuzzy Tree 0
+fuzzy tree abc
+qqqqqqqq
+show 1
+foo "bar"
+"binary search" -trie
+(heap OR stack) AND sort
+tree AND NOT binary
+dijk*
+*ing AND heap
+heap size>550
+heap AND
+explain and heap sort
+explain graph (dijkstra OR kruskal) -tree
+fuzzy serach 1
+set distance damerau
+fuzzy serach 1
+prefix s
+set scorer bm25+
+shortest path
+set scorer tfidf
+set title 3
+set proximity 1
+explain binary search tree
+set title 0
+settings
+quit

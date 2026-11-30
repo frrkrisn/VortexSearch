@@ -1,0 +1,121 @@
+category,query,mode,strategy,matched,comparisons,total_p50_us,total_p95_us,total_max_us,match_p50_us,match_p95_us,match_max_us
+"and-skewed","babe kada",and,written,249,4978,22.5,34.6,37.4,7.2,10.5,10.7
+"and-skewed","babe kada",and,merge,249,4978,28.1,39.5,43.3,13.1,15.3,16.6
+"and-skewed","babe kada",and,gallop,249,2415,16.0,30.3,41.8,2.7,5.7,8.3
+"and-skewed","babe kada",and,adaptive,249,2415,15.3,28.4,28.4,2.3,4.4,4.9
+"and-skewed","bobe keda",and,written,263,4762,33.6,39.1,44.4,9.4,11.6,12.2
+"and-skewed","bobe keda",and,merge,263,4762,37.6,60.2,60.6,13.8,31.8,35.2
+"and-skewed","bobe keda",and,gallop,263,2450,28.3,32.8,37.6,4.6,6.2,6.8
+"and-skewed","bobe keda",and,adaptive,263,2450,28.2,31.0,36.7,4.5,5.3,9.7
+"and-skewed","babe vafo",and,written,84,4959,18.8,24.5,26.3,8.6,11.1,11.2
+"and-skewed","babe vafo",and,merge,84,4959,23.0,28.9,50.3,12.8,15.7,15.7
+"and-skewed","babe vafo",and,gallop,84,1038,12.4,23.6,44.2,2.2,3.8,4.5
+"and-skewed","babe vafo",and,adaptive,84,1038,12.3,21.9,29.9,2.2,5.7,11.3
+"and-skewed","bobe vefo",and,written,95,4679,19.9,20.6,21.1,8.5,8.9,9.1
+"and-skewed","bobe vefo",and,merge,95,4679,24.2,25.6,25.7,12.7,13.6,13.7
+"and-skewed","bobe vefo",and,gallop,95,1164,13.7,15.1,29.5,2.4,2.8,16.4
+"and-skewed","bobe vefo",and,adaptive,95,1164,13.7,14.6,52.1,2.4,2.7,2.8
+"and-skewed","babe sane",and,written,32,4797,15.0,16.2,17.4,7.8,8.2,9.0
+"and-skewed","babe sane",and,merge,32,4797,20.5,28.3,120.9,12.8,21.3,109.8
+"and-skewed","babe sane",and,gallop,32,467,8.7,10.3,11.9,1.4,1.9,2.0
+"and-skewed","babe sane",and,adaptive,32,467,8.6,9.3,10.3,1.4,1.5,1.6
+"and-skewed","bobe sene",and,written,38,4690,15.6,16.8,17.3,8.1,8.4,8.4
+"and-skewed","bobe sene",and,merge,38,4690,20.0,22.0,38.2,12.6,12.7,13.6
+"and-skewed","bobe sene",and,gallop,38,560,9.0,10.3,10.8,1.6,1.8,1.8
+"and-skewed","bobe sene",and,adaptive,38,560,9.0,10.3,28.7,1.6,1.8,1.8
+"and-skewed","babe sagebe",and,written,10,4644,13.3,14.3,43.1,7.6,7.9,28.6
+"and-skewed","babe sagebe",and,merge,10,4644,17.8,19.7,21.2,12.1,12.8,13.5
+"and-skewed","babe sagebe",and,gallop,10,192,6.6,8.2,9.7,1.0,1.2,1.5
+"and-skewed","babe sagebe",and,adaptive,10,192,6.6,7.3,7.5,1.0,1.1,1.1
+"and-skewed","bobe segebe",and,written,15,4558,13.1,16.0,18.3,7.3,7.9,8.1
+"and-skewed","bobe segebe",and,merge,15,4558,17.1,19.5,21.7,11.4,12.5,13.1
+"and-skewed","bobe segebe",and,gallop,15,262,6.8,8.0,8.1,1.0,1.3,1.4
+"and-skewed","bobe segebe",and,adaptive,15,262,6.8,8.0,9.2,1.0,1.3,1.6
+"and-three","babe fabe kaga",and,written,62,8721,32.8,50.2,54.2,20.2,34.8,39.5
+"and-three","babe fabe kaga",and,merge,62,8700,36.1,39.5,40.2,23.6,24.8,25.5
+"and-three","babe fabe kaga",and,gallop,62,1845,16.4,19.1,21.3,3.9,4.6,5.4
+"and-three","babe fabe kaga",and,adaptive,62,1845,16.2,21.0,32.3,3.8,4.3,6.3
+"and-three","bebe febe kala",and,written,47,8528,31.5,40.6,43.8,20.8,29.4,30.4
+"and-three","bebe febe kala",and,merge,47,8426,33.8,46.8,57.7,22.9,25.1,35.3
+"and-three","bebe febe kala",and,gallop,47,1335,14.3,16.4,19.5,3.3,3.7,4.3
+"and-three","bebe febe kala",and,adaptive,47,1335,13.9,16.1,17.4,3.2,3.6,3.7
+"and-three","bibe fibe kana",and,written,31,8333,18.4,45.2,47.6,13.1,33.0,34.6
+"and-three","bibe fibe kana",and,merge,31,8318,19.3,47.5,60.3,14.0,27.5,29.1
+"and-three","bibe fibe kana",and,gallop,31,1045,6.8,16.8,35.2,1.6,3.8,8.5
+"and-three","bibe fibe kana",and,adaptive,31,1045,6.8,16.0,22.4,1.6,3.5,5.4
+"and-three","bobe fobe kara",and,written,23,8077,13.8,22.1,36.3,9.3,17.5,26.7
+"and-three","bobe fobe kara",and,merge,23,7976,14.1,14.2,31.0,9.5,9.6,20.6
+"and-three","bobe fobe kara",and,gallop,23,832,5.8,8.4,14.5,1.3,2.1,3.2
+"and-three","bobe fobe kara",and,adaptive,23,832,5.8,11.9,13.1,1.3,2.3,2.7
+"and-similar","babe bebe",and,written,4967,5000,584.9,627.6,631.9,14.9,15.7,17.2
+"and-similar","babe bebe",and,merge,4967,5000,579.2,623.6,824.6,14.8,16.5,212.3
+"and-similar","babe bebe",and,gallop,4967,19904,593.0,617.9,629.8,32.9,42.8,46.5
+"and-similar","babe bebe",and,adaptive,4967,5000,581.2,685.7,803.6,14.4,18.8,27.0
+"and-similar","bibe bobe",and,written,4643,4966,456.5,590.7,594.8,14.6,18.1,18.5
+"and-similar","bibe bobe",and,merge,4643,4966,418.1,589.2,649.7,11.0,18.2,18.3
+"and-similar","bibe bobe",and,gallop,4643,19224,452.2,589.5,592.7,19.7,36.9,43.5
+"and-similar","bibe bobe",and,adaptive,4643,4966,458.9,571.4,597.5,15.2,19.3,28.0
+"and-similar","bube dabe",and,written,4167,4894,434.6,522.0,572.5,17.5,21.8,22.7
+"and-similar","bube dabe",and,merge,4167,4894,501.5,533.4,536.2,20.6,24.1,24.6
+"and-similar","bube dabe",and,gallop,4167,18339,518.3,558.2,735.0,36.0,41.0,49.5
+"and-similar","bube dabe",and,adaptive,4167,4894,470.0,518.5,528.6,20.7,21.7,23.9
+"and-similar","debe dibe",and,written,3678,4771,451.2,543.0,650.7,23.0,24.3,28.1
+"and-similar","debe dibe",and,merge,3678,4771,451.7,478.2,614.6,22.8,24.6,31.7
+"and-similar","debe dibe",and,gallop,3678,17174,466.9,605.6,627.8,36.4,38.3,211.0
+"and-similar","debe dibe",and,adaptive,3678,4771,457.2,480.7,483.8,22.9,25.1,49.1
+"or","kabe kebe kibe",or,written,4247,0,816.0,858.0,870.1,207.3,218.7,224.5
+"or","kabe kebe kibe",or,merge,4247,0,816.8,882.4,883.6,207.1,235.9,237.8
+"or","kabe kebe kibe",or,gallop,4247,0,825.4,841.9,845.9,208.0,223.2,228.0
+"or","kabe kebe kibe",or,adaptive,4247,0,819.5,1039.5,1158.4,207.4,236.3,555.5
+"or","vabo vebo vibo",or,written,1045,0,98.7,127.0,180.6,15.9,19.9,54.9
+"or","vabo vebo vibo",or,merge,1045,0,97.9,143.2,153.0,16.0,22.2,24.9
+"or","vabo vebo vibo",or,gallop,1045,0,97.1,149.7,177.2,15.6,20.7,21.7
+"or","vabo vebo vibo",or,adaptive,1045,0,97.8,138.6,162.2,16.0,32.5,37.2
+"or","palu pelu pilu",or,written,153,0,16.4,18.4,18.6,1.9,2.1,2.1
+"or","palu pelu pilu",or,merge,153,0,15.9,17.9,19.8,1.8,2.1,2.1
+"or","palu pelu pilu",or,gallop,153,0,16.4,17.6,25.0,1.8,2.1,3.4
+"or","palu pelu pilu",or,adaptive,153,0,16.6,19.8,38.2,1.8,2.2,2.3
+"boolean","(dabe OR debe) AND babe AND NOT bibe",or,written,134,5000,229.5,316.4,316.8,196.7,274.2,275.2
+"boolean","(dabe OR debe) AND babe AND NOT bibe",or,merge,134,5000,231.0,321.8,447.0,195.7,279.8,391.4
+"boolean","(dabe OR debe) AND babe AND NOT bibe",or,gallop,134,19562,288.3,339.9,361.8,248.4,298.9,301.9
+"boolean","(dabe OR debe) AND babe AND NOT bibe",or,adaptive,134,5000,295.2,346.1,389.5,252.8,301.3,353.1
+"boolean","(sabe OR sebe) AND babe AND NOT bibe",or,written,48,4999,54.0,140.5,154.6,46.1,118.3,124.9
+"boolean","(sabe OR sebe) AND babe AND NOT bibe",or,merge,48,4999,55.6,122.9,175.1,47.6,103.0,152.4
+"boolean","(sabe OR sebe) AND babe AND NOT bibe",or,gallop,48,11709,65.2,149.4,160.5,57.2,120.8,139.6
+"boolean","(sabe OR sebe) AND babe AND NOT bibe",or,adaptive,48,4999,55.5,159.3,171.2,47.2,131.6,144.0
+"boolean","(fado OR fedo) AND babe AND NOT bibe",or,written,6,4995,22.0,23.4,23.5,17.2,17.7,18.3
+"boolean","(fado OR fedo) AND babe AND NOT bibe",or,merge,6,4995,22.0,22.7,24.2,17.2,17.5,19.1
+"boolean","(fado OR fedo) AND babe AND NOT bibe",or,gallop,6,3006,18.0,20.3,26.1,13.2,15.2,19.2
+"boolean","(fado OR fedo) AND babe AND NOT bibe",or,adaptive,6,3006,18.0,19.4,25.7,13.2,14.0,20.5
+"phrase","""babe bebe""",or,written,2540,5000,3017.9,3937.6,3943.2,2778.7,3599.9,3607.7
+"phrase","""babe bebe""",or,merge,2540,5000,3242.4,3968.9,5178.4,2919.9,3616.1,4398.4
+"phrase","""babe bebe""",or,gallop,2540,19904,3427.8,4173.7,4383.2,3032.5,3794.3,3922.1
+"phrase","""babe bebe""",or,adaptive,2540,5000,3127.8,3894.5,3936.5,2875.0,3562.9,3564.5
+"phrase","""bobe bube""",or,written,354,4940,1612.7,1877.3,2197.2,1540.1,1802.2,2103.7
+"phrase","""bobe bube""",or,merge,354,4940,1616.2,2003.9,2026.6,1549.1,1844.8,1952.3
+"phrase","""bobe bube""",or,gallop,354,18628,1564.4,1960.4,2205.8,1495.7,1883.0,2107.5
+"phrase","""bobe bube""",or,adaptive,354,4940,1615.2,2118.7,2216.9,1549.8,2045.9,2134.0
+"phrase","""dobe dube""",or,written,79,4635,962.8,1099.9,1202.3,934.3,1071.5,1166.4
+"phrase","""dobe dube""",or,merge,79,4635,980.8,1333.2,1341.7,956.4,1289.5,1309.8
+"phrase","""dobe dube""",or,gallop,79,16047,975.3,1097.4,1098.0,948.2,1060.9,1068.7
+"phrase","""dobe dube""",or,adaptive,79,4635,967.7,1206.2,1333.0,941.1,1170.9,1296.7
+"wildcard","fab*",or,written,4077,0,1121.6,1367.5,1792.8,161.2,189.1,223.5
+"wildcard","fab*",or,merge,4077,0,1128.9,1299.7,1344.5,139.4,173.5,177.5
+"wildcard","fab*",or,gallop,4077,0,1152.1,1321.0,1331.9,160.2,177.7,233.8
+"wildcard","fab*",or,adaptive,4077,0,1255.8,1415.9,1423.7,161.3,173.4,174.6
+"wildcard","bebe *de",and,written,4506,4990,7227.3,7675.2,8059.4,661.6,789.6,812.5
+"wildcard","bebe *de",and,merge,4506,4990,6865.2,7563.6,7663.9,663.9,772.5,805.9
+"wildcard","bebe *de",and,gallop,4506,18570,6810.8,7485.3,7525.9,677.7,723.4,729.7
+"wildcard","bebe *de",and,adaptive,4506,4990,7001.2,8007.3,8175.8,662.1,802.8,1213.2
+"filter","dibe size>1kb",or,written,2424,4305,205.8,317.4,341.1,98.2,147.7,173.3
+"filter","dibe size>1kb",or,merge,2424,4305,208.0,328.3,337.8,94.0,147.2,150.7
+"filter","dibe size>1kb",or,gallop,2424,11794,219.5,306.6,323.5,93.5,117.8,126.9
+"filter","dibe size>1kb",or,adaptive,2424,4305,246.0,353.6,408.6,88.2,165.5,215.8
+"filter","babe mabi size:500b..1kb",and,written,198,7210,40.6,78.7,115.3,28.1,52.0,83.7
+"filter","babe mabi size:500b..1kb",and,merge,198,7196,38.4,86.5,112.2,25.2,61.4,79.0
+"filter","babe mabi size:500b..1kb",and,gallop,198,5917,35.7,88.4,138.4,23.7,64.2,96.5
+"filter","babe mabi size:500b..1kb",and,adaptive,198,4250,31.7,86.1,111.9,19.6,56.5,72.5
+"typo","pugox",or,written,66,0,168.9,295.3,305.6,0.2,0.4,0.4
+"typo","pugox",or,merge,66,0,195.6,289.6,297.0,0.2,0.4,0.4
+"typo","pugox",or,gallop,66,0,189.5,294.1,306.0,0.2,0.4,0.4
+"typo","pugox",or,adaptive,66,0,196.2,285.2,286.6,0.2,0.4,0.5

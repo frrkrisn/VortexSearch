@@ -1,0 +1,5 @@
+Dynamic Programming
+Dynamic programming solves problems by breaking them into overlapping subproblems and storing results to avoid recomputation.
+Memoization is top down recursion with a cache. Tabulation is bottom up filling of a table.
+Classic dynamic programming problems include the knapsack problem, longest common subsequence, coin change, and edit distance.
+The Levenshtein edit distance between two strings is computed with a table where each cell stores the minimum insertions, deletions and substitutions. It can be optimized to use only two rows of memory.

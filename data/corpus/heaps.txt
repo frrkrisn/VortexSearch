@@ -1,0 +1,5 @@
+Heaps and Priority Queues
+A binary heap is a complete binary tree stored in an array. In a min heap every parent is smaller than its children, so the minimum element is always at the root.
+Insert and extract min take O(log n) time using sift up and sift down. Building a heap from an array takes O(n) time with heapify.
+A priority queue is usually implemented with a heap. It is used in Dijkstra's shortest path algorithm, Huffman coding, and finding the top k elements.
+To keep the top k largest elements, maintain a min heap of size k and replace the root when a larger element arrives.
