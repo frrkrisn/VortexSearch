@@ -36,7 +36,7 @@ shortest path -dijkstra
 ```
 and heap sort
 ```
-> "AND requires all words. Posting lists are sorted by docID so I intersect them with a two-pointer merge in O(N+M)."
+> "AND requires all words. Document lists are sorted, so I intersect them with a two-pointer merge, or galloping search when one list is at least 8 times longer."
 
 ### Step 5 – Phrase search (1 min)
 ```
@@ -76,14 +76,14 @@ fuzzy algoritm 2
 prefix bin
 prefix dyn
 ```
-> "Prefix search on the TST: walk down to the end of the prefix in O(prefix length), then collect every word in that subtree."
+> "Prefix search on the TST: walk down the prefix, then find the 10 words in the most documents, skipping subtrees that cannot beat them."
 
 ### Step 9 – Wrap up (30 s)
 ```
 stats
 quit
 ```
-> "So: TST for dictionary + autocomplete, positional inverted index for AND/phrase, BK-Tree + Levenshtein DP for typos, BM25 + min-heap for top-K ranking. All custom, no search libraries."
+> "So: TST for dictionary + autocomplete, positional inverted index for AND/phrase, BK-Tree + Levenshtein distance for typos, BM25 + min-heap for top-K ranking. All custom, no search libraries."
 
 **Tip:** If something unexpected happens, don't panic – explain *why* from the data structure. That impresses more than a perfect run.
 
@@ -144,7 +144,6 @@ explain and heap sort
 
  Query ──► lexer ──► recursive-descent parser ──► syntax tree
        ──► each word: TST exact lookup ──(miss, not excluded)──► BK-Tree nearest (k=1 or 2)
-       ──► each term: TST exact lookup ──(miss)──► BK-Tree nearest (k=1 or 2)
        ──► evaluate tree: OR = union | AND = planner (merge or gallop) | PHRASE = intersect + positions | filters = binary search
        ──► NOT lists are subtracted
        ──► BM25 score each candidate ──► min-heap size K ──► sort ──► print + snippet
@@ -288,12 +287,12 @@ Roughly doubles memory (positions + token strings). A real engine would store by
 |---|---|
 | Index build | O(T · L) T = total tokens, L = avg word length (+ BK insert per unique word, O(depth · L²)) |
 | TST lookup | O(L) avg |
-| Prefix | O(P + size of output subtree) |
+| Prefix, top 10 | Walk the prefix, then a pruned search with a heap; worst case visits the whole subtree |
 | Levenshtein | O(m·n) time, O(min(m,n)) space |
 | BK search | sub-linear in practice, O(V) worst |
-| AND intersect | O(N + M) |
+| AND intersect | Merge O(N + M), or galloping O(N log(M/N)) for uneven lists |
 | Phrase check | O(p₁ · t · log p) per doc |
-| BM25 | O(candidates · terms · log postings) |
+| Ranking | Whichever is cheaper: search each list per candidate, or walk each list once |
 | Top-K | O(C log K) |
 
 ### I. Limitations & improvements (they *will* ask)
@@ -301,7 +300,7 @@ Roughly doubles memory (positions + token strings). A real engine would store by
 - **Sync is only partly incremental:** only changed files are read and tokenized, but all segments are merged and the in-memory index is rebuilt.
 - **One writer at a time:** two programs must not change the same saved index together.
 - **Phrase queries** are the slowest kind on large data, because positions must be checked in every candidate.
-- **TST unbalanced** – depends on insertion order.
+- **TST balance:** after a fresh build its shape depends on insertion order; a loaded saved index inserts words middle-first.
 - **No stemming** – "tree" vs "trees" are separate terms.
 - **Snippets** show normalized words, not the original capitals and punctuation.
 - **Automatic correction picks one word;** `fuzzy` shows up to 10 alternatives.
@@ -327,7 +326,7 @@ BM25 is a per-term sum; a doc that only matches one term gets the same contribut
 It didn't change scores – it removed docs. The remaining docs keep their scores.
 
 **Q: How would you add a new data structure / feature?**
-E.g. a document-frequency max-heap for "top terms", a skip list for faster intersection, or a Bloom filter in front of the TST to quickly reject unknown words.
+E.g. stemming, a Bloom filter in front of the TST to reject unknown words, or size-tiered segment merging.
 
 **Q: What is your hardest bug / design decision?**
 Good answer: keeping stopword positions so phrase search is correct; or choosing k by word length for fuzzy matching so short words don't get wrong corrections.

@@ -1,6 +1,33 @@
 # VortexSearch
 
-A command-line search engine over a folder of `.txt` files, written in C++17. It uses a ternary search tree, a positional inverted index, a BK-tree and BM25 ranking with a min-heap.
+A command-line search engine over a folder of `.txt` files, written in C++17. The search engine uses no external search libraries. It was built as a data structures and algorithms course project.
+
+## Features
+
+| Area | What it does |
+|---|---|
+| Core structures | Ternary search tree, positional inverted index, BK-tree, min-heap for the top results |
+| Queries | `AND`, `OR`, `NOT`, brackets, phrases, `word*`, `*word`, size and year filters, `explain` |
+| Typos and autocomplete | Levenshtein (Myers bit-parallel) or Damerau distance; completions ranked by document count |
+| Ranking | BM25, BM25+, TF-IDF, title weight and proximity bonus |
+| Storage and speed | Saved index with segments, k-way merge and checksums; adaptive query planner; LRU and LFU caches |
+
+```text
+> huffmn codng
+  'huffmn' not found, using 'huffman' (BK-Tree)
+  'codng' not found, using 'coding' (BK-Tree)
+  1 matching docs, top 1
+  1. heaps.txt                    score=4.6464
+```
+
+Output shortened. Built and tested on Windows with GCC (MSYS2) and Microsoft's compiler; other systems are untested.
+
+## Documentation
+
+- [Project guide](docs/Project_Guide.pdf): instructions, worked examples and viva notes
+- [Final report](docs/Final_Report.pdf): design, measurements and limitations
+- [Demo script](DEMO.md)
+- Phase reports: [1](docs/Phase1_Report.pdf), [2](docs/Phase2_Report.pdf), [3](docs/Phase3_Report.pdf)
 
 ## Build and run
 
